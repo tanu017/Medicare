@@ -1,0 +1,1 @@
+# This is a medical based application which is used by patients, doctors and receptionists at the hospital to track medical records, appointments and other necessary information.
